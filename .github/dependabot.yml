@@ -1,0 +1,16 @@
+version: 2
+# To check on demand, use Insights > Dependency graph > Dependabot >
+# Recent update jobs > Check for updates for the desired ecosystem.
+updates:
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: docker
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
